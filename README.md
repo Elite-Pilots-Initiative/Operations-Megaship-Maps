@@ -7,7 +7,7 @@ The maps are not intended to be engineering drawings, nor do I expect the measur
 In other words:
 "I'm a tinkerer, not an engineer."
 
-**[Open Elite Dangerous Operations Megaship Maps](https://elite-pilots-initiative.github.io/EPI-Operational-Resources/)**
+**[Open Elite Dangerous Operations Megaship Maps](https://elite-pilots-initiative.github.io/Operations-Megaship-Maps/)**
 
 ## What these maps are trying to do
 
@@ -44,9 +44,9 @@ As the maps improve, better observations can replace earlier approximations.
 
 ## Using and contributing
 
-**Players:** Visit [Elite Dangerous Operations Megaship Maps](https://elite-pilots-initiative.github.io/EPI-Operational-Resources/) to view and use the interactive maps.
+**Players:** Visit [Elite Dangerous Operations Megaship Maps](https://elite-pilots-initiative.github.io/Operations-Megaship-Maps/) to view and use the interactive maps.
 
-**Developers and contributors:** Visit the [Elite Dangerous Operations Megaship Maps repository](https://github.com/Elite-Pilots-Initiative/EPI-Operational-Resources) for the project source, development, and contributions.
+**Developers and contributors:** Visit the [Elite Dangerous Operations Megaship Maps repository](https://github.com/Elite-Pilots-Initiative/Operations-Megaship-Maps) for the project source, development, and contributions.
 
 ## Found something wrong?
 
