@@ -1,5 +1,5 @@
 {
-  "name": "epi-operational-resources",
+  "name": "operations-megaship-maps",
   "private": true,
   "scripts": {
     "dev": "vite"
